@@ -40,8 +40,6 @@ Outside of work and studying, I enjoy:
 
 ## 🎬 Films I Love
 
-A few films that have stuck with me, whether it's the story, visuals or just the overall vibe
-
 ###  My Top Films
 
 | Film | Why I Love It |
