@@ -47,7 +47,6 @@ Outside of work and studying, I enjoy:
 | White Chicks | Unmatched comedy |
 | Pirates Of The Caribbean | Jonny Depp |
 | Shutter Island | The psychological twists |
-| Pulp Fiction | The characters and storytelling |
 
 ---
 
